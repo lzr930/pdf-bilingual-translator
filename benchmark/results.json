@@ -1,0 +1,25 @@
+{
+  "case": "translate-sample-001",
+  "paper": "Synthetic 3-page two-column paper",
+  "metrics": {
+    "pages": 3,
+    "segments": 68,
+    "translatable": 40,
+    "translated": 40,
+    "untranslated": 0,
+    "table_cells": 34,
+    "formulas": 2,
+    "figures": 1,
+    "references": 6,
+    "segments_with_flags": 0,
+    "term_consistency": 1.0,
+    "status": "success",
+    "assemble_wall_time_s": 0.17
+  },
+  "tests": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  "reproduce": "python -m unittest discover -s tests -p 'test_*.py' -v"
+}

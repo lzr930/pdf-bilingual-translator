@@ -1,0 +1,15 @@
+CMD: C:\Users\lizongrui\AppData\Local\Doubao\User Data\sandbox_runtime\bases\fa694f517e5995233c80a9a8db5212c2\python\python.exe C:\Users\lizongrui\Doubao\chats\2026-12-02\new-chat\pdf-translator\scripts\assemble.py --input C:\Users\lizongrui\Doubao\chats\2026-12-02\new-chat\pdf-translator\tests\sample_case --work C:\Users\lizongrui\Doubao\chats\2026-12-02\new-chat\pdf-translator\tests\_work --output C:\Users\lizongrui\Doubao\chats\2026-12-02\new-chat\pdf-translator\examples\sample_output
+EXIT: 0
+WALL: 0.17s
+STDOUT:
+{
+  "status": "success",
+  "segments": 68,
+  "translated": 40,
+  "untranslated": 0,
+  "term_consistency": 1.0,
+  "out": "C:\\Users\\lizongrui\\Doubao\\chats\\2026-12-02\\new-chat\\pdf-translator\\examples\\sample_output"
+}
+
+STDERR:
+

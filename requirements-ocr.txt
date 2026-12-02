@@ -1,0 +1,2 @@
+# OCR is optional. Install only when the input contains scanned pages.
+rapidocr-onnxruntime>=1.3

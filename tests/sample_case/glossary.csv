@@ -1,0 +1,32 @@
+term,count,translation,locked,context
+reading order,,阅读顺序,yes,sample glossary
+table structure,,表格结构,yes,sample glossary
+multi-column,,多栏,yes,sample glossary
+scientific PDFs,,科研 PDF,yes,sample glossary
+parser,,解析器,yes,sample glossary
+column gutter,,栏间空白,yes,sample glossary
+gutters,,栏间空白,yes,sample glossary
+full-width,,通栏,yes,sample glossary
+band boundaries,,分带边界,yes,sample glossary
+merged header cells,,合并表头单元格,yes,sample glossary
+text extractor,,文本提取器,yes,sample glossary
+content stream,,内容流,yes,sample glossary
+bounding boxes,,边界框,yes,sample glossary
+table reconstruction,,表格重建,yes,sample glossary
+ruling lines,,表格线,yes,sample glossary
+header rows,,表头行,yes,sample glossary
+display formulas,,独立公式,yes,sample glossary
+superscripts,,上标,yes,sample glossary
+subscripts,,下标,yes,sample glossary
+layout type,,版式类型,yes,sample glossary
+treatment group,,治疗组,yes,sample glossary
+mean,,均值,yes,sample glossary
+standard deviation,,标准差,yes,sample glossary
+control group,,对照组,yes,sample glossary
+recovery,,恢复率,yes,sample glossary
+articles,,文章,yes,sample glossary
+references,,参考文献,yes,sample glossary
+formula,,公式,yes,sample glossary
+stress,,应力,yes,sample glossary
+applied force,,施加力,yes,sample glossary
+cross-sectional area,,横截面积,yes,sample glossary

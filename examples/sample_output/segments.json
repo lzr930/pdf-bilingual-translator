@@ -1,0 +1,3124 @@
+{
+  "case_id": "translate-sample-001",
+  "target_language": "zh-CN",
+  "source": {
+    "file": "paper.pdf",
+    "sha256": "8407ea3370a26525e662b57eb5c2dd668a66610b8bc5ebc6bd2a58401f80c34e",
+    "page_count": 3,
+    "backend": "pymupdf"
+  },
+  "n_segments": 68,
+  "n_translatable": 40,
+  "segments": [
+    {
+      "seg_id": "S001",
+      "block_id": "p1-b0004",
+      "block_ids": [
+        "p1-b0004"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        43.4,
+        140.46,
+        54.39
+      ],
+      "bboxes": [
+        [
+          60.0,
+          43.4,
+          140.46,
+          54.39
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "",
+      "level": 0,
+      "text": "RESEARCH ARTICLE",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S002",
+      "block_id": "p1-b0000",
+      "block_ids": [
+        "p1-b0000"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        151.44,
+        68.16,
+        443.83,
+        116.48
+      ],
+      "bboxes": [
+        [
+          151.44,
+          68.16,
+          443.83,
+          116.48
+        ]
+      ],
+      "kind": "title",
+      "section_id": "",
+      "level": 0,
+      "text": "Reading Order and Table Structure in Multi-Column Scientific PDFs",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S003",
+      "block_id": "p1-b0013",
+      "block_ids": [
+        "p1-b0013"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        209.57,
+        124.94,
+        385.7,
+        138.95
+      ],
+      "bboxes": [
+        [
+          209.57,
+          124.94,
+          385.7,
+          138.95
+        ]
+      ],
+      "kind": "authors",
+      "section_id": "",
+      "level": 0,
+      "text": "A. Researcher, B. Coauthor and C. Writer",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "S004",
+      "block_id": "p1-b0001",
+      "block_ids": [
+        "p1-b0001"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        192.51,
+        138.94,
+        402.76,
+        152.95
+      ],
+      "bboxes": [
+        [
+          192.51,
+          138.94,
+          402.76,
+          152.95
+        ]
+      ],
+      "kind": "affiliation",
+      "section_id": "",
+      "level": 0,
+      "text": "Department of Measurement, Example University",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "S005",
+      "block_id": "p1-b0005",
+      "block_ids": [
+        "p1-b0005"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        167.56,
+        97.21,
+        181.41
+      ],
+      "bboxes": [
+        [
+          60.0,
+          167.56,
+          97.21,
+          181.41
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec01",
+      "level": 1,
+      "text": "Abstract",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S006",
+      "block_id": "p1-b0002",
+      "block_ids": [
+        "p1-b0002"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        184.31,
+        511.23,
+        233.33
+      ],
+      "bboxes": [
+        [
+          60.0,
+          184.31,
+          511.23,
+          233.33
+        ]
+      ],
+      "kind": "abstract",
+      "section_id": "sec01",
+      "level": 0,
+      "text": "We describe a parser that reconstructs reading order in two-column papers. The method detects column gutters from line geometry, keeps full-width elements as band boundaries, and rebuilds tables with merged header cells. On a test set of 120 articles it recovered 97.4% of paragraphs in the correct order. Keywords: reading order; table extraction; PDF; layout analysis",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "120 articles",
+          "97.4%"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S007",
+      "block_id": "p1-b0007",
+      "block_ids": [
+        "p1-b0007"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        242.79,
+        131.24,
+        258.72
+      ],
+      "bboxes": [
+        [
+          60.0,
+          242.79,
+          131.24,
+          258.72
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec02",
+      "level": 1,
+      "text": "1 Introduction",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "1 "
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S008",
+      "block_id": "p1-b0008",
+      "block_ids": [
+        "p1-b0008"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        260.3,
+        276.34,
+        332.97
+      ],
+      "bboxes": [
+        [
+          60.0,
+          260.3,
+          276.34,
+          332.97
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec02",
+      "level": 0,
+      "text": "Scientific articles are usually typeset in two columns. A naive text extractor reads the content stream, which interleaves the columns line by line, so the resulting sentences are scrambled. The problem is not typographic but structural: the order of the words on the page differs from the order in the file.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S009",
+      "block_id": "p1-b0009",
+      "block_ids": [
+        "p1-b0009"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        335.34,
+        178.97,
+        349.88
+      ],
+      "bboxes": [
+        [
+          60.0,
+          335.34,
+          178.97,
+          349.88
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec03",
+      "level": 2,
+      "text": "1.1 Why geometry matters",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "1.1 "
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S010",
+      "block_id": "p1-b0010",
+      "block_ids": [
+        "p1-b0010"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        350.8,
+        286.15,
+        411.47
+      ],
+      "bboxes": [
+        [
+          60.0,
+          350.8,
+          286.15,
+          411.47
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec03",
+      "level": 0,
+      "text": "A line belongs to a column because of where it sits, not because of when it was written. Once every line has a box, a gutter is a vertical strip that no narrow line crosses. Full-width titles and spanning figures interrupt the columns and therefore delimit reading bands.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S011",
+      "block_id": "p1-b0012",
+      "block_ids": [
+        "p1-b0012"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        90.0,
+        555.47,
+        230.88,
+        566.14
+      ],
+      "bboxes": [
+        [
+          90.0,
+          555.47,
+          230.88,
+          566.14
+        ]
+      ],
+      "kind": "caption",
+      "section_id": "sec03",
+      "level": 0,
+      "text": "Figure 1. Signal versus time for the test run.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "1"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": [
+          "Figure 1"
+        ]
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S012",
+      "block_id": "p1-b0014",
+      "block_ids": [
+        "p1-b0014"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        308.64,
+        261.47,
+        417.29,
+        272.14
+      ],
+      "bboxes": [
+        [
+          308.64,
+          261.47,
+          417.29,
+          272.14
+        ]
+      ],
+      "kind": "caption",
+      "section_id": "sec03",
+      "level": 0,
+      "text": "Table 1. Recovery by layout type.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "1"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": [
+          "Table 1"
+        ]
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S013",
+      "block_id": "p1-b0015",
+      "block_ids": [
+        "p1-b0015"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        308.64,
+        359.88,
+        355.59,
+        375.81
+      ],
+      "bboxes": [
+        [
+          308.64,
+          359.88,
+          355.59,
+          375.81
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec04",
+      "level": 1,
+      "text": "2 Method",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "2 M"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S014",
+      "block_id": "p1-b0016",
+      "block_ids": [
+        "p1-b0016",
+        "p1-b0017",
+        "p1-b0018",
+        "p1-b0019",
+        "p1-b0020"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        308.64,
+        377.39,
+        533.95,
+        438.06
+      ],
+      "bboxes": [
+        [
+          308.64,
+          377.39,
+          515.77,
+          390.06
+        ],
+        [
+          308.64,
+          389.39,
+          533.95,
+          402.06
+        ],
+        [
+          308.64,
+          401.39,
+          527.1,
+          414.06
+        ],
+        [
+          308.64,
+          413.39,
+          518.11,
+          426.06
+        ],
+        [
+          308.64,
+          425.39,
+          329.48,
+          438.06
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec04",
+      "level": 0,
+      "text": "The pipeline has three stages. First, text lines and their bounding boxes are extracted. Second, gutters are found by projecting narrow lines onto the x axis. Third, paragraphs are assembled inside each column and ordered band by band.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 5
+    },
+    {
+      "seg_id": "S015",
+      "block_id": "p1-b0003",
+      "block_ids": [
+        "p1-b0003"
+      ],
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        60.0,
+        766.52,
+        390.9,
+        775.86
+      ],
+      "bboxes": [
+        [
+          60.0,
+          766.52,
+          390.9,
+          775.86
+        ]
+      ],
+      "kind": "footnote",
+      "section_id": "sec04",
+      "level": 0,
+      "text": "1 Code and fixtures: https://example.org/pdfdoc. The fixture used in this paper is generated by tests/make_fixtures.py.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "1 "
+        ],
+        "formulas": [],
+        "links": [
+          "https://example.org/pdfdoc."
+        ],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S016",
+      "block_id": "p2-b0000",
+      "block_ids": [
+        "p2-b0000"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        57.99,
+        179.78,
+        73.92
+      ],
+      "bboxes": [
+        [
+          60.0,
+          57.99,
+          179.78,
+          73.92
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec05",
+      "level": 2,
+      "text": "2.1 Table reconstruction",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "2.1 "
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S017",
+      "block_id": "p2-b0001",
+      "block_ids": [
+        "p2-b0001"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        75.5,
+        286.39,
+        124.17
+      ],
+      "bboxes": [
+        [
+          60.0,
+          75.5,
+          286.39,
+          124.17
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec05",
+      "level": 0,
+      "text": "Ruling lines give the grid. When a cell box repeats across a row or a column, the cell spans that range. The parser stores the span explicitly rather than duplicating the text, so the Markdown and HTML views agree with the page.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S018",
+      "block_id": "p2-b0002",
+      "block_ids": [
+        "p2-b0002"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        129.5,
+        279.23,
+        178.17
+      ],
+      "bboxes": [
+        [
+          60.0,
+          129.5,
+          279.23,
+          178.17
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec05",
+      "level": 0,
+      "text": "Header rows are detected from ruling geometry and from the absence of numeric values in the first row. A repeated header at the top of the next page is dropped when a table continues.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S019",
+      "block_id": "p2-b0003",
+      "block_ids": [
+        "p2-b0003"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        259.47,
+        219.53,
+        270.14
+      ],
+      "bboxes": [
+        [
+          60.0,
+          259.47,
+          219.53,
+          270.14
+        ]
+      ],
+      "kind": "caption",
+      "section_id": "sec05",
+      "level": 0,
+      "text": "Table 2. Measurement results by treatment group.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "2"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": [
+          "Table 2"
+        ]
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S020",
+      "block_id": "p2-b0004",
+      "block_ids": [
+        "p2-b0004"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        441.89,
+        279.52,
+        478.56
+      ],
+      "bboxes": [
+        [
+          60.0,
+          441.89,
+          279.52,
+          478.56
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec05",
+      "level": 0,
+      "text": "Table 2 reports the outcome. The high-dose group has the largest mean, 19.2 units, with a standard deviation of 2.0. The control group mean is 12.4.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "12.4",
+          "19.2 units",
+          "2 ",
+          "2.0"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": [
+          "Table 2"
+        ]
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S021",
+      "block_id": "p2-b0005",
+      "block_ids": [
+        "p2-b0005"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        480.93,
+        157.15,
+        495.47
+      ],
+      "bboxes": [
+        [
+          60.0,
+          480.93,
+          157.15,
+          495.47
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec06",
+      "level": 2,
+      "text": "2.2 Formula handling",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "2.2 "
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S022",
+      "block_id": "p2-b0006",
+      "block_ids": [
+        "p2-b0006"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        496.39,
+        272.14,
+        533.06
+      ],
+      "bboxes": [
+        [
+          60.0,
+          496.39,
+          272.14,
+          533.06
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec06",
+      "level": 0,
+      "text": "Display formulas are recognised by their isolation, their centring and their equation number. Superscripts and subscripts are rebuilt from span offsets.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S023",
+      "block_id": "p2-b0008",
+      "block_ids": [
+        "p2-b0008"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        308.64,
+        574.39,
+        513.9,
+        611.06
+      ],
+      "bboxes": [
+        [
+          308.64,
+          574.39,
+          513.9,
+          611.06
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec06",
+      "level": 0,
+      "text": "Here sigma is the stress, F the applied force and A the cross-sectional area. The equation number is kept as a field, not as part of the formula text.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S024",
+      "block_id": "p2-b0009",
+      "block_ids": [
+        "p2-b0009"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        308.64,
+        612.38,
+        353.04,
+        628.31
+      ],
+      "bboxes": [
+        [
+          308.64,
+          612.38,
+          353.04,
+          628.31
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec07",
+      "level": 1,
+      "text": "3 Results",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "3 "
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S025",
+      "block_id": "p2-b0010",
+      "block_ids": [
+        "p2-b0010"
+      ],
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        308.64,
+        629.89,
+        527.07,
+        678.56
+      ],
+      "bboxes": [
+        [
+          308.64,
+          629.89,
+          527.07,
+          678.56
+        ]
+      ],
+      "kind": "paragraph",
+      "section_id": "sec07",
+      "level": 0,
+      "text": "Across the 120 articles, 97.4% of paragraphs were placed in the correct order. The remaining errors were concentrated in pages with a spanning figure and a short heading in the gutter.",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "120 articles",
+          "97.4%"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S026",
+      "block_id": "p3-b0000",
+      "block_ids": [
+        "p3-b0000"
+      ],
+      "page": 3,
+      "page_end": 3,
+      "bbox": [
+        60.0,
+        57.99,
+        113.64,
+        73.92
+      ],
+      "bboxes": [
+        [
+          60.0,
+          57.99,
+          113.64,
+          73.92
+        ]
+      ],
+      "kind": "heading",
+      "section_id": "sec08",
+      "level": 1,
+      "text": "References",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1
+    },
+    {
+      "seg_id": "S027",
+      "block_id": "p3-b0001",
+      "block_ids": [
+        "p3-b0001"
+      ],
+      "page": 3,
+      "page_end": 3,
+      "bbox": [
+        60.0,
+        76.65,
+        482.5,
+        98.06
+      ],
+      "bboxes": [
+        [
+          60.0,
+          76.65,
+          482.5,
+          98.06
+        ]
+      ],
+      "kind": "reference",
+      "section_id": "sec08",
+      "level": 0,
+      "text": "[1] Smith, J. and Doe, A. (2024). Reading order recovery for two-column PDFs. Journal of Document Analysis, 12(3), 44-59. doi:10.1234/jda.2024.0044",
+      "translatable": false,
+      "protected": {
+        "citations": [
+          "[1]"
+        ],
+        "numbers": [
+          "1",
+          "10.1234",
+          "12",
+          "2024",
+          "3",
+          "44",
+          "59"
+        ],
+        "formulas": [],
+        "links": [
+          "10.1234/jda.2024.0044"
+        ],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "S028",
+      "block_id": "p3-b0002",
+      "block_ids": [
+        "p3-b0002"
+      ],
+      "page": 3,
+      "page_end": 3,
+      "bbox": [
+        60.0,
+        102.05,
+        509.06,
+        123.46
+      ],
+      "bboxes": [
+        [
+          60.0,
+          102.05,
+          509.06,
+          123.46
+        ]
+      ],
+      "kind": "reference",
+      "section_id": "sec08",
+      "level": 0,
+      "text": "[2] Lee, K. (2023). Table structure recognition with merged cells. In Proceedings of the Conference on Document Engineering, pages 101-110.",
+      "translatable": false,
+      "protected": {
+        "citations": [
+          "[2]"
+        ],
+        "numbers": [
+          "101",
+          "110",
+          "2",
+          "2023"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "S029",
+      "block_id": "p3-b0003",
+      "block_ids": [
+        "p3-b0003"
+      ],
+      "page": 3,
+      "page_end": 3,
+      "bbox": [
+        60.0,
+        127.45,
+        393.37,
+        138.66
+      ],
+      "bboxes": [
+        [
+          60.0,
+          127.45,
+          393.37,
+          138.66
+        ]
+      ],
+      "kind": "reference",
+      "section_id": "sec08",
+      "level": 0,
+      "text": "[3] Wang, L. and Zhang, Y. (2022). A geometric approach to column detection. arXiv:2201.01234.",
+      "translatable": false,
+      "protected": {
+        "citations": [
+          "[3]"
+        ],
+        "numbers": [
+          "2022",
+          "2201.01234",
+          "3"
+        ],
+        "formulas": [],
+        "links": [
+          "arXiv:2201.01234"
+        ],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "S030",
+      "block_id": "p3-b0004",
+      "block_ids": [
+        "p3-b0004"
+      ],
+      "page": 3,
+      "page_end": 3,
+      "bbox": [
+        60.0,
+        142.65,
+        434.9,
+        153.86
+      ],
+      "bboxes": [
+        [
+          60.0,
+          142.65,
+          434.9,
+          153.86
+        ]
+      ],
+      "kind": "reference",
+      "section_id": "sec08",
+      "level": 0,
+      "text": "[4] Garcia, M. (2021). Evaluating OCR on scanned scientific articles. Digital Scholarship Quarterly, 8(2), 1-18.",
+      "translatable": false,
+      "protected": {
+        "citations": [
+          "[4]"
+        ],
+        "numbers": [
+          "1",
+          "18",
+          "2",
+          "2021",
+          "4",
+          "8"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "S031",
+      "block_id": "p3-b0005",
+      "block_ids": [
+        "p3-b0005"
+      ],
+      "page": 3,
+      "page_end": 3,
+      "bbox": [
+        60.0,
+        157.85,
+        476.67,
+        169.06
+      ],
+      "bboxes": [
+        [
+          60.0,
+          157.85,
+          476.67,
+          169.06
+        ]
+      ],
+      "kind": "reference",
+      "section_id": "sec08",
+      "level": 0,
+      "text": "[5] Chen, R. (2020). Section hierarchy extraction from scholarly PDFs. Technical Report TR-2020-07, Example University.",
+      "translatable": false,
+      "protected": {
+        "citations": [
+          "[5]"
+        ],
+        "numbers": [
+          "07",
+          "2020",
+          "5"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "S032",
+      "block_id": "p3-b0006",
+      "block_ids": [
+        "p3-b0006"
+      ],
+      "page": 3,
+      "page_end": 3,
+      "bbox": [
+        60.0,
+        173.05,
+        478.09,
+        184.26
+      ],
+      "bboxes": [
+        [
+          60.0,
+          173.05,
+          478.09,
+          184.26
+        ]
+      ],
+      "kind": "reference",
+      "section_id": "sec08",
+      "level": 0,
+      "text": "[6] Novak, P. and Ivanova, S. (2019). Symbols and formulas in born-digital documents. Journal of Typography, 5(1), 22-40.",
+      "translatable": false,
+      "protected": {
+        "citations": [
+          "[6]"
+        ],
+        "numbers": [
+          "1",
+          "2019",
+          "22",
+          "40",
+          "5",
+          "6"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      },
+      "merged_fragments": 1,
+      "reason_not_translated": "names, affiliations and bibliographic entries are kept verbatim"
+    },
+    {
+      "seg_id": "p1-t1-R00C00",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        308.64,
+        281.89,
+        380.64,
+        301.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 0,
+      "col": 0,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "Layout",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R00C01",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        380.64,
+        281.89,
+        436.64,
+        301.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 0,
+      "col": 1,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "Articles",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R00C02",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        436.64,
+        281.89,
+        500.64,
+        301.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 0,
+      "col": 2,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "Recovery",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R01C00",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        308.64,
+        301.89,
+        380.64,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 1,
+      "col": 0,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "Single column",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R01C01",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        380.64,
+        301.89,
+        436.64,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 1,
+      "col": 1,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "40",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "40"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R01C02",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        436.64,
+        301.89,
+        500.64,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 1,
+      "col": 2,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "99.1%",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "99.1%"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R02C00",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        308.64,
+        321.89,
+        380.64,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 2,
+      "col": 0,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "Two columns",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R02C01",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        380.64,
+        321.89,
+        436.64,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 2,
+      "col": 1,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "60",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "60"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R02C02",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        436.64,
+        321.89,
+        500.64,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 2,
+      "col": 2,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "97.4%",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "97.4%"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R03C00",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        308.64,
+        341.89,
+        380.64,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 3,
+      "col": 0,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "Three columns",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R03C01",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        380.64,
+        341.89,
+        436.64,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 3,
+      "col": 1,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "20",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "20"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p1-t1-R03C02",
+      "block_id": "p1-t1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        436.64,
+        341.89,
+        500.64,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p1-t1",
+      "row": 3,
+      "col": 2,
+      "n_rows": 4,
+      "n_cols": 3,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 1. Recovery by layout type.",
+      "text": "94.8%",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "94.8%"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R00C00",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        281.89,
+        246.0,
+        301.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 0,
+      "col": 0,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 2,
+      "header": true,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "Treatment",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R00C02",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        246.0,
+        281.89,
+        486.0,
+        301.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 0,
+      "col": 2,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 3,
+      "header": true,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "Measurement",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R01C00",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        301.89,
+        156.0,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 1,
+      "col": 0,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "Group",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R01C01",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        156.0,
+        301.89,
+        246.0,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 1,
+      "col": 1,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "Dose (mg)",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R01C02",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        246.0,
+        301.89,
+        336.0,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 1,
+      "col": 2,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "Mean",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R01C03",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        336.0,
+        301.89,
+        416.0,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 1,
+      "col": 3,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "SD",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R01C04",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        416.0,
+        301.89,
+        486.0,
+        321.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 1,
+      "col": 4,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": true,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "n",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R02C00",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        321.89,
+        156.0,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 2,
+      "col": 0,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "Control",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R02C01",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        156.0,
+        321.89,
+        246.0,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 2,
+      "col": 1,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "0",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "0"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R02C02",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        246.0,
+        321.89,
+        336.0,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 2,
+      "col": 2,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "12.4",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "12.4"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R02C03",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        336.0,
+        321.89,
+        416.0,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 2,
+      "col": 3,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "1.1",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "1.1"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R02C04",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        416.0,
+        321.89,
+        486.0,
+        341.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 2,
+      "col": 4,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "10",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "10"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R03C00",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        341.89,
+        156.0,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 3,
+      "col": 0,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "Low",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R03C01",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        156.0,
+        341.89,
+        246.0,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 3,
+      "col": 1,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "5",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "5"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R03C02",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        246.0,
+        341.89,
+        336.0,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 3,
+      "col": 2,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "15.8",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "15.8"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R03C03",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        336.0,
+        341.89,
+        416.0,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 3,
+      "col": 3,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "1.4",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "1.4"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R03C04",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        416.0,
+        341.89,
+        486.0,
+        361.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 3,
+      "col": 4,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "10",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "10"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R04C00",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        60.0,
+        361.89,
+        156.0,
+        381.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 4,
+      "col": 0,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "High",
+      "translatable": true,
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R04C01",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        156.0,
+        361.89,
+        246.0,
+        381.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 4,
+      "col": 1,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "20",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "20"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R04C02",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        246.0,
+        361.89,
+        336.0,
+        381.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 4,
+      "col": 2,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "19.2",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "19.2"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R04C03",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        336.0,
+        361.89,
+        416.0,
+        381.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 4,
+      "col": 3,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "2.0",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "2.0"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "p2-t2-R04C04",
+      "block_id": "p2-t2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        416.0,
+        361.89,
+        486.0,
+        381.89
+      ],
+      "kind": "table_cell",
+      "table_id": "p2-t2",
+      "row": 4,
+      "col": 4,
+      "n_rows": 5,
+      "n_cols": 5,
+      "rowspan": 1,
+      "colspan": 1,
+      "header": false,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "text": "9",
+      "translatable": false,
+      "protected": {
+        "citations": [],
+        "numbers": [
+          "9"
+        ],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "E01",
+      "block_id": "p1-eq1",
+      "page": 1,
+      "page_end": 1,
+      "bbox": [
+        86.0,
+        424.7,
+        282.64,
+        437.73
+      ],
+      "kind": "formula",
+      "text": "R = αN + βM",
+      "latex": "R = \\alpha N + \\beta M",
+      "number": "1",
+      "translatable": false,
+      "reason_not_translated": "display formula is kept verbatim",
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    },
+    {
+      "seg_id": "E02",
+      "block_id": "p2-eq2",
+      "page": 2,
+      "page_end": 2,
+      "bbox": [
+        348.64,
+        554.29,
+        531.28,
+        567.32
+      ],
+      "kind": "formula",
+      "text": "σ = F / A",
+      "latex": "\\sigma = F / A",
+      "number": "2",
+      "translatable": false,
+      "reason_not_translated": "display formula is kept verbatim",
+      "protected": {
+        "citations": [],
+        "numbers": [],
+        "formulas": [],
+        "links": [],
+        "labels": []
+      }
+    }
+  ],
+  "tables": [
+    {
+      "id": "p1-t1",
+      "page": 1,
+      "bbox": [
+        308.64,
+        281.89,
+        500.64,
+        361.89
+      ],
+      "n_rows": 4,
+      "n_cols": 3,
+      "header_rows": 1,
+      "caption": "Table 1. Recovery by layout type.",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Layout",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            308.64,
+            281.89,
+            380.64,
+            301.89
+          ]
+        },
+        {
+          "row": 0,
+          "col": 1,
+          "text": "Articles",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            380.64,
+            281.89,
+            436.64,
+            301.89
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "text": "Recovery",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            436.64,
+            281.89,
+            500.64,
+            301.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "Single column",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            308.64,
+            301.89,
+            380.64,
+            321.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "40",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            380.64,
+            301.89,
+            436.64,
+            321.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "text": "99.1%",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            436.64,
+            301.89,
+            500.64,
+            321.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "Two columns",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            308.64,
+            321.89,
+            380.64,
+            341.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "60",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            380.64,
+            321.89,
+            436.64,
+            341.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "text": "97.4%",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            436.64,
+            321.89,
+            500.64,
+            341.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "text": "Three columns",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            308.64,
+            341.89,
+            380.64,
+            361.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "text": "20",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            380.64,
+            341.89,
+            436.64,
+            361.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "text": "94.8%",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            436.64,
+            341.89,
+            500.64,
+            361.89
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2-t2",
+      "page": 2,
+      "bbox": [
+        60.0,
+        281.89,
+        486.0,
+        381.89
+      ],
+      "n_rows": 5,
+      "n_cols": 5,
+      "header_rows": 2,
+      "caption": "Table 2. Measurement results by treatment group.",
+      "cells": [
+        {
+          "row": 0,
+          "col": 0,
+          "text": "Treatment",
+          "rowspan": 1,
+          "colspan": 2,
+          "header": true,
+          "bbox": [
+            60.0,
+            281.89,
+            246.0,
+            301.89
+          ]
+        },
+        {
+          "row": 0,
+          "col": 2,
+          "text": "Measurement",
+          "rowspan": 1,
+          "colspan": 3,
+          "header": true,
+          "bbox": [
+            246.0,
+            281.89,
+            486.0,
+            301.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 0,
+          "text": "Group",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            60.0,
+            301.89,
+            156.0,
+            321.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 1,
+          "text": "Dose (mg)",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            156.0,
+            301.89,
+            246.0,
+            321.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "text": "Mean",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            246.0,
+            301.89,
+            336.0,
+            321.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 3,
+          "text": "SD",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            336.0,
+            301.89,
+            416.0,
+            321.89
+          ]
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "text": "n",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": true,
+          "bbox": [
+            416.0,
+            301.89,
+            486.0,
+            321.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 0,
+          "text": "Control",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            60.0,
+            321.89,
+            156.0,
+            341.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 1,
+          "text": "0",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            156.0,
+            321.89,
+            246.0,
+            341.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "text": "12.4",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            246.0,
+            321.89,
+            336.0,
+            341.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "text": "1.1",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            336.0,
+            321.89,
+            416.0,
+            341.89
+          ]
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "text": "10",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            416.0,
+            321.89,
+            486.0,
+            341.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 0,
+          "text": "Low",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            60.0,
+            341.89,
+            156.0,
+            361.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 1,
+          "text": "5",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            156.0,
+            341.89,
+            246.0,
+            361.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "text": "15.8",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            246.0,
+            341.89,
+            336.0,
+            361.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 3,
+          "text": "1.4",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            336.0,
+            341.89,
+            416.0,
+            361.89
+          ]
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "text": "10",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            416.0,
+            341.89,
+            486.0,
+            361.89
+          ]
+        },
+        {
+          "row": 4,
+          "col": 0,
+          "text": "High",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            60.0,
+            361.89,
+            156.0,
+            381.89
+          ]
+        },
+        {
+          "row": 4,
+          "col": 1,
+          "text": "20",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            156.0,
+            361.89,
+            246.0,
+            381.89
+          ]
+        },
+        {
+          "row": 4,
+          "col": 2,
+          "text": "19.2",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            246.0,
+            361.89,
+            336.0,
+            381.89
+          ]
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "text": "2.0",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            336.0,
+            361.89,
+            416.0,
+            381.89
+          ]
+        },
+        {
+          "row": 4,
+          "col": 4,
+          "text": "9",
+          "rowspan": 1,
+          "colspan": 1,
+          "header": false,
+          "bbox": [
+            416.0,
+            361.89,
+            486.0,
+            381.89
+          ]
+        }
+      ]
+    }
+  ],
+  "formulas": [
+    {
+      "id": "p1-eq1",
+      "page": 1,
+      "bbox": [
+        86.0,
+        424.7,
+        282.64,
+        437.73
+      ],
+      "text": "R = αN + βM",
+      "text_linear": "R = αN + βM",
+      "latex": "R = \\alpha N + \\beta M",
+      "latex_guess": "R = \\alpha N + \\beta M",
+      "confidence": 0.75,
+      "number": "1",
+      "block": "p1-b0011"
+    },
+    {
+      "id": "p2-eq2",
+      "page": 2,
+      "bbox": [
+        348.64,
+        554.29,
+        531.28,
+        567.32
+      ],
+      "text": "σ = F / A",
+      "text_linear": "σ = F / A",
+      "latex": "\\sigma = F / A",
+      "latex_guess": "\\sigma = F / A",
+      "confidence": 0.74,
+      "number": "2",
+      "block": "p2-b0007"
+    }
+  ],
+  "figures": [
+    {
+      "id": "p1-fig1",
+      "page": 1,
+      "bbox": [
+        70.0,
+        449.89,
+        276.64,
+        541.89
+      ],
+      "kind": "vector",
+      "caption": "Figure 1. Signal versus time for the test run.",
+      "caption_block": "p1-b0012",
+      "image_path": "C:\\Users\\lizongrui\\Doubao\\chats\\2026-12-02\\new-chat\\pdf-translator\\tests\\_work\\parse\\figures\\p1-fig1.png"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec01",
+      "title": "Abstract",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "block_id": "p1-b0005",
+      "path": "1"
+    },
+    {
+      "id": "sec02",
+      "title": "1 Introduction",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "block_id": "p1-b0007",
+      "path": "1",
+      "number": "1",
+      "children": [
+        "sec03"
+      ]
+    },
+    {
+      "id": "sec03",
+      "title": "1.1 Why geometry matters",
+      "level": 2,
+      "page_start": 1,
+      "page_end": 1,
+      "block_id": "p1-b0009",
+      "path": "1.1",
+      "number": "1.1",
+      "parent_id": "sec02"
+    },
+    {
+      "id": "sec04",
+      "title": "2 Method",
+      "level": 1,
+      "page_start": 1,
+      "page_end": 1,
+      "block_id": "p1-b0015",
+      "path": "2",
+      "number": "2",
+      "children": [
+        "sec05",
+        "sec06"
+      ]
+    },
+    {
+      "id": "sec05",
+      "title": "2.1 Table reconstruction",
+      "level": 2,
+      "page_start": 2,
+      "page_end": 2,
+      "block_id": "p2-b0000",
+      "path": "2.1",
+      "number": "2.1",
+      "parent_id": "sec04"
+    },
+    {
+      "id": "sec06",
+      "title": "2.2 Formula handling",
+      "level": 2,
+      "page_start": 2,
+      "page_end": 2,
+      "block_id": "p2-b0005",
+      "path": "2.2",
+      "number": "2.2",
+      "parent_id": "sec04"
+    },
+    {
+      "id": "sec07",
+      "title": "3 Results",
+      "level": 1,
+      "page_start": 2,
+      "page_end": 3,
+      "block_id": "p2-b0009",
+      "path": "3",
+      "number": "3"
+    },
+    {
+      "id": "sec08",
+      "title": "References",
+      "level": 1,
+      "page_start": 3,
+      "page_end": 3,
+      "block_id": "p3-b0000",
+      "path": "5"
+    }
+  ],
+  "metadata": {
+    "format": "PDF 1.3",
+    "title": "Reading Order and Table Structure in Multi-Column Scientific PDFs",
+    "author": "A. Researcher, B. Coauthor and C. Writer",
+    "subject": "unspecified",
+    "creator": "anonymous",
+    "producer": "ReportLab PDF Library - (opensource)",
+    "creationDate": "D:20261202213300+08'00'",
+    "modDate": "D:20261202213300+08'00'"
+  },
+  "uncertainty": [
+    {
+      "code": "formula_latex_heuristic",
+      "severity": "info",
+      "message": "Formula p1-eq1: LaTeX is a symbol-level guess from glyph positions, not a verified transcription.",
+      "page": 1,
+      "bbox": [
+        86.0,
+        424.7,
+        282.64,
+        437.73
+      ],
+      "block_id": "p1-eq1"
+    },
+    {
+      "code": "formula_latex_heuristic",
+      "severity": "info",
+      "message": "Formula p2-eq2: LaTeX is a symbol-level guess from glyph positions, not a verified transcription.",
+      "page": 2,
+      "bbox": [
+        348.64,
+        554.29,
+        531.28,
+        567.32
+      ],
+      "block_id": "p2-eq2"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "input_classes": [
+    {
+      "name": "born_digital_two_column",
+      "support": "full",
+      "evidence": "reading order + paragraph merge"
+    },
+    {
+      "name": "born_digital_single_column",
+      "support": "full",
+      "evidence": "same pipeline; single-column pages still get bbox locators"
+    },
+    {
+      "name": "scanned_pdf",
+      "support": "OCR fallback",
+      "evidence": "rapidocr optional; uncertainty surfaced"
+    },
+    {
+      "name": "tables_with_ruling_lines",
+      "support": "full",
+      "evidence": "explicit rowspan/colspan"
+    },
+    {
+      "name": "complex_math",
+      "support": "partial",
+      "evidence": "LaTeX is symbol-level reconstruction; formula string preserved"
+    }
+  ],
+  "output_contract": "superset with alias resolution; unknown fields reported in _contract_resolution",
+  "non_goals": [
+    "standalone machine translation",
+    "typeset PDF generation",
+    "copyrighted paper redistribution"
+  ]
+}

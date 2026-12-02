@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Runtime working directories
+/app/
+/work/
+/input/
+/output/
+
+# Generated test scratch
+tests/_work/
+tests/_parse/
+tests/_out_*/
+tests/_tmp*/
+
+# Editor
+.vscode/
+.idea/

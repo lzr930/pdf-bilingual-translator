@@ -1,0 +1,139 @@
+{
+  "arm_version": "1.1",
+  "paper": {
+    "title": "PDF Bilingual Translator Skill (阅读03｜文献翻译)",
+    "challenge_id": "product-arena-01-5a9928c1",
+    "target_claims": [
+      "Paragraph-level bilingual alignment with page and bbox evidence",
+      "Locked terminology across abstract, body, tables and captions",
+      "Mechanical verification of numbers, citations, formulas, labels and negation"
+    ]
+  },
+  "entrypoint": "scripts/assemble.py",
+  "entrypoint_args": [
+    "--input",
+    "/input",
+    "--work",
+    "/app/work",
+    "--output",
+    "/app/output"
+  ],
+  "agents_used": [
+    {
+      "agent_id": "doubao-main",
+      "role": "author and runner"
+    }
+  ],
+  "skills_used": [
+    {
+      "skill_id": "pdf-bilingual-translator",
+      "version": "1.0.0"
+    }
+  ],
+  "environment": {
+    "python_version": "3.9+",
+    "dependencies": "requirements.txt",
+    "extra_packages": [
+      "rapidocr-onnxruntime (optional OCR)"
+    ],
+    "estimated_runtime_minutes": 1.0,
+    "gpu_required": false
+  },
+  "execution": {
+    "ran_at": "2026-12-02T14:45:00Z",
+    "ran_by": "agent:doubao-main",
+    "wall_time_s": 0.17,
+    "exit_code": 0,
+    "log_path": "execution/run.log",
+    "artifacts": [
+      {
+        "id": "result-json",
+        "path": "examples/sample_output/result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "c6dc4c1696e9e8ee227939cecc781e39dc2e14276222be999048ddd69deea449"
+      },
+      {
+        "id": "bilingual-md",
+        "path": "examples/sample_output/bilingual.md",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "dff8a9b7a12f5ed515728ce994ee3fe9b7c24c469a73bfc9781370e5ee2c7d55"
+      },
+      {
+        "id": "qa-report",
+        "path": "examples/sample_output/qa_report.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "2ac87a296dbf94738d58b83a8839d575952a4edc2d7e02a28c062eebe72f0af0"
+      },
+      {
+        "id": "glossary-json",
+        "path": "examples/sample_output/glossary.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "f4525b3c93ec7aa74f497b2fa46023cb5fbbf7ca44f397af8fad15928fcc4ac4"
+      },
+      {
+        "id": "benchmark-json",
+        "path": "benchmark/results.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "64ff51712367849c036f4c7c4d1acb626099255d035c3c824931971475f34f9a"
+      },
+      {
+        "id": "run-log",
+        "path": "execution/run.log",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "90e914e8644c865dc4ce37922e8ed79867465d2c960567fa8b54fa3d8f83f86f"
+      }
+    ]
+  },
+  "trace": {
+    "files": [
+      "trace/trace.jsonl"
+    ],
+    "step_count": 5
+  },
+  "expected_outputs": [
+    {
+      "name": "translated_title",
+      "type": "data",
+      "produced_by": [
+        "result-json"
+      ],
+      "comparison_method": "custom"
+    },
+    {
+      "name": "bilingual_paragraphs",
+      "type": "data",
+      "produced_by": [
+        "result-json",
+        "bilingual-md"
+      ],
+      "comparison_method": "custom"
+    },
+    {
+      "name": "locked_glossary",
+      "type": "data",
+      "produced_by": [
+        "result-json",
+        "glossary-json"
+      ],
+      "comparison_method": "custom"
+    },
+    {
+      "name": "qa_report",
+      "type": "data",
+      "produced_by": [
+        "result-json",
+        "qa-report"
+      ],
+      "comparison_method": "custom"
+    }
+  ],
+  "handoff": {
+    "next_suggestion": "Run the three fixed cases; inspect qa_report.json and uncertainty before treating a translation as final."
+  }
+}
