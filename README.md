@@ -1,5 +1,7 @@
 # pdf-bilingual-translator
 
+[GitHub repository](https://github.com/lzr930/pdf-bilingual-translator)
+
 A Skill for **paragraph-level bilingual translation of scientific PDFs** with a
 locked glossary, page/bbox evidence, and mechanical QA. Built for the Bohrium
 Playground challenge **阅读03｜文献翻译** (`product-arena-01-5a9928c1`).
