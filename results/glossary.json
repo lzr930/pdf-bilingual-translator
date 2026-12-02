@@ -1,0 +1,221 @@
+{
+  "terms": [
+    {
+      "term": "reading order",
+      "translation": "阅读顺序",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "table structure",
+      "translation": "表格结构",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "multi-column",
+      "translation": "多栏",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "scientific PDFs",
+      "translation": "科研 PDF",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "parser",
+      "translation": "解析器",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "column gutter",
+      "translation": "栏间空白",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "gutters",
+      "translation": "栏间空白",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "full-width",
+      "translation": "通栏",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "band boundaries",
+      "translation": "分带边界",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "merged header cells",
+      "translation": "合并表头单元格",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "text extractor",
+      "translation": "文本提取器",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "content stream",
+      "translation": "内容流",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "bounding boxes",
+      "translation": "边界框",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "table reconstruction",
+      "translation": "表格重建",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "ruling lines",
+      "translation": "表格线",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "header rows",
+      "translation": "表头行",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "display formulas",
+      "translation": "独立公式",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "superscripts",
+      "translation": "上标",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "subscripts",
+      "translation": "下标",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "layout type",
+      "translation": "版式类型",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "treatment group",
+      "translation": "治疗组",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "mean",
+      "translation": "均值",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "standard deviation",
+      "translation": "标准差",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "control group",
+      "translation": "对照组",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "recovery",
+      "translation": "恢复率",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "articles",
+      "translation": "文章",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "references",
+      "translation": "参考文献",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "formula",
+      "translation": "公式",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "stress",
+      "translation": "应力",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "applied force",
+      "translation": "施加力",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    },
+    {
+      "term": "cross-sectional area",
+      "translation": "横截面积",
+      "locked": true,
+      "count": 0,
+      "context": "sample glossary"
+    }
+  ]
+}

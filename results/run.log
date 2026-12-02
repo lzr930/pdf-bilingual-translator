@@ -1,0 +1,5 @@
+CMD: python scripts/prepare.py --input tests/sample_case --work tests/_work
+CMD: python scripts/glossary.py --work tests/_work --strict
+CMD: python scripts/assemble.py --input tests/sample_case --work tests/_work --output examples/sample_output
+assembled result.json with 40 translations
+status=success segments=68 translated=40 untranslated=0 flags=0 term_consistency=1.0

@@ -1,35 +1,55 @@
 {
-  "input_classes": [
+  "deviations_from_paper": [
     {
-      "name": "born_digital_two_column",
-      "support": "full",
-      "evidence": "reading order + paragraph merge"
+      "target": "bilingual_paragraphs",
+      "metric": "paragraph_coverage",
+      "actual_value": 1.0,
+      "reference_value": 1.0,
+      "score": 1.0,
+      "evidence_artifact": "result-json"
     },
     {
-      "name": "born_digital_single_column",
-      "support": "full",
-      "evidence": "same pipeline; single-column pages still get bbox locators"
+      "target": "locked_glossary",
+      "metric": "exact_match",
+      "actual_value": 1.0,
+      "reference_value": 1.0,
+      "score": 1.0,
+      "evidence_artifact": "glossary-json"
     },
     {
-      "name": "scanned_pdf",
-      "support": "OCR fallback",
-      "evidence": "rapidocr optional; uncertainty surfaced"
+      "target": "qa_report",
+      "metric": "segments_with_flags",
+      "actual_value": 0.0,
+      "reference_value": 0.0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report"
     },
     {
-      "name": "tables_with_ruling_lines",
-      "support": "full",
-      "evidence": "explicit rowspan/colspan"
-    },
-    {
-      "name": "complex_math",
-      "support": "partial",
-      "evidence": "LaTeX is symbol-level reconstruction; formula string preserved"
+      "target": "translated_title",
+      "metric": "exact_match",
+      "actual_value": 1.0,
+      "reference_value": 1.0,
+      "score": 1.0,
+      "evidence_artifact": "result-json"
     }
   ],
-  "output_contract": "superset with alias resolution; unknown fields reported in _contract_resolution",
-  "non_goals": [
-    "standalone machine translation",
-    "typeset PDF generation",
-    "copyrighted paper redistribution"
+  "envelope": [
+    {
+      "condition": "born-digital two-column sample",
+      "supported": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "mode": "scanned page OCR errors",
+      "impact": "uncertainty is surfaced; translation fidelity may drop",
+      "evidence_artifact": "qa-report"
+    }
+  ],
+  "sensitivity": [
+    {
+      "parameter": "locked glossary",
+      "effect": "a locked term mismatch fails the glossary check"
+    }
   ]
 }

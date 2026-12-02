@@ -1,0 +1,17 @@
+{
+  "summary": {
+    "segments": 68,
+    "translatable": 40,
+    "translated": 40,
+    "untranslated": 0,
+    "segments_with_flags": 0,
+    "term_occurrences": 40,
+    "term_occurrences_ok": 40,
+    "term_consistency": 1.0,
+    "glossary_terms": 31
+  },
+  "untranslated": [],
+  "items": [],
+  "critical_failures": [],
+  "note": "Flags are mechanical checks; a fluent translation still needs human review for meaning."
+}
